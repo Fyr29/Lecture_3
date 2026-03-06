@@ -9,13 +9,24 @@ number_2 =  int(input('Введите второе число: '))
 while action == '/' and number_2 == 0:
         number_2 =  int(input('Деление на 0 невозможно\nВведите новое число: '))
 
-if action == '+':
-    print(f'{number_1} + {number_2} = {number_1 + number_2}')
-elif action == '-':
-    print(f'{number_1} - {number_2} = {number_1 - number_2}')
-elif action == '*':
-    print(f'{number_1} * {number_2} = {number_1 * number_2}')
-elif action == '/':
-    print(f'{number_1} / {number_2} = {number_1 / number_2}')
-print()
+# if action == '+':
+#     print(f'{number_1} + {number_2} = {number_1 + number_2}')
+# elif action == '-':
+#     print(f'{number_1} - {number_2} = {number_1 - number_2}')
+# elif action == '*':
+#     print(f'{number_1} * {number_2} = {number_1 * number_2}')
+# elif action == '/':
+#     print(f'{number_1} / {number_2} = {number_1 / number_2}')
+# print()
 
+match action:
+    case '+':
+        print(f'{number_1} + {number_2} = {number_1 + number_2}')
+    case '-':
+        print(f'{number_1} - {number_2} = {number_1 - number_2}')
+    case '*':
+        print(f'{number_1} * {number_2} = {number_1 * number_2}')
+    case '/':
+        print(f'{number_1} / {number_2} = {number_1 / number_2}')
+
+print()
