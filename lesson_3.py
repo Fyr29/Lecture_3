@@ -161,8 +161,8 @@
 # print(number_a)
 
 #########
-# number_b = 6
-#
+number_b = 5
+
 # if number_b < 5:
 #     if number_b % 2 == 0:
 #         number_a = 10
@@ -171,8 +171,10 @@
 # else:
 #     number_a = 20
 
-# number_a = 10 if number_b % 2 == 0 else 15 if number_b < 5 else 20
-# print(number_a)
+# number_a = 10 if number_b < 5 and number_b % 2 == 0 else 20 if number_b > 5 else 15
+
+number_a = 10 if number_b % 2 == 0 and number_b < 5 else 15 if number_b < 5 else 20
+print(number_a)
 
 #################################################################
 # list
@@ -225,57 +227,57 @@
 # print(user_2)
 # print(users)
 #
-numbers = [1, 4, 2, 7, 4, 9, 6, 1, 4]
-print(numbers)
-# append(item): додає елемент item до кінця списку
-
-numbers.append(2222)
-print(numbers)
-#
-# # insert(index, item): додає елемент item до списку за індексом index
-#
-numbers.insert(1, 3333)
-print(numbers)
-#
-# # extend(items): додає набір елементів items до кінця списку
-#
-numbers.extend([2, 3, 4])
-print(numbers)
-#
-numbers += [1, 2, 3, 4]  # numbers = numbers + [1, 2, 3, 4]
-print(numbers)
-#
-# # remove(item):видаляє елемент item. Видаляється лише перше входження елемента.
-# # Якщо елемент не знайдено, генерує виняток ValueError
-#
-numbers.remove(2222)
-print(numbers)
-
-# clear(): видалення всіх елементів зі списку
-
-# numbers.clear()
+# numbers = [1, 4, 2, 7, 4, 9, 6, 1, 4]
 # print(numbers)
-
-# del numbers
+# # append(item): додає елемент item до кінця списку
+#
+# numbers.append(2222)
 # print(numbers)
-
-# index(item): повертає індекс елемента item. Якщо елемент не знайдено, генерує виняток ValueError
-
-print(numbers.index(7))
-
-# pop([index]): видаляє та повертає елемент за індексом index.
-# Якщо індекс не передано, просто видаляє останній елемент.
-
-result = numbers.pop(0)
-print(result)
-print(numbers)
+# #
+# # # insert(index, item): додає елемент item до списку за індексом index
+# #
+# numbers.insert(1, 3333)
+# print(numbers)
+# #
+# # # extend(items): додає набір елементів items до кінця списку
+# #
+# numbers.extend([2, 3, 4])
+# print(numbers)
+# #
+# numbers += [1, 2, 3, 4]  # numbers = numbers + [1, 2, 3, 4]
+# print(numbers)
+# #
+# # # remove(item):видаляє елемент item. Видаляється лише перше входження елемента.
+# # # Якщо елемент не знайдено, генерує виняток ValueError
+# #
+# numbers.remove(2222)
+# print(numbers)
 #
-print(numbers.pop())
-print(numbers)
+# # clear(): видалення всіх елементів зі списку
 #
-# # count(item): повертає кількість входжень елемента item до списку
+# # numbers.clear()
+# # print(numbers)
 #
-print(numbers.count(6))
+# # del numbers
+# # print(numbers)
+#
+# # index(item): повертає індекс елемента item. Якщо елемент не знайдено, генерує виняток ValueError
+#
+# print(numbers.index(7))
+#
+# # pop([index]): видаляє та повертає елемент за індексом index.
+# # Якщо індекс не передано, просто видаляє останній елемент.
+#
+# result = numbers.pop(0)
+# print(result)
+# print(numbers)
+# #
+# print(numbers.pop())
+# print(numbers)
+# #
+# # # count(item): повертає кількість входжень елемента item до списку
+# #
+# print(numbers.count(6))
 
 # sort([key]): Сортує елементи. За умовчанням сортує за зростанням.
 # Але за допомогою key ми можемо передати функцію сортування.
@@ -359,6 +361,7 @@ print(numbers.count(6))
 # [12, 3, 4, 10, 8] => [8, 12, 3, 4, 10]
 
 # nums = [12, 3, 4, 10, 8]
+# print(nums)
 # if len(nums) > 0:
 #     nums.insert(0, nums[-1])
 #     # print(nums)
