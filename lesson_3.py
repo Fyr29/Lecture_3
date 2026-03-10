@@ -173,8 +173,8 @@ number_b = 5
 
 # number_a = 10 if number_b < 5 and number_b % 2 == 0 else 20 if number_b > 5 else 15
 
-number_a = 10 if number_b % 2 == 0 and number_b < 5 else 15 if number_b < 5 else 20
-print(number_a)
+# number_a = 10 if number_b % 2 == 0 and number_b < 5 else 15 if number_b < 5 else 20
+# print(number_a)
 
 #################################################################
 # list
@@ -292,7 +292,8 @@ print(number_a)
 # print(numbers)
 
 # people = ["Tom", "bob", "alice", "Sam", "Bill"]
-# v1
+#
+# # v1
 # people.sort()
 # print(people)
 # # v2
@@ -386,11 +387,13 @@ print(number_a)
 # Важливо! Потрібно створити рішення, яке обробляє 3 випадки - список порожній,
 # у списку парна кількість елементів і в списку непарна кількість елементів.
 
-# nums = []
+# nums = [1, 2, 3, 4, 5, 6, 7, 8]
 # middle_index = len(nums) // 2
+# print(middle_index)
 #
 # if len(nums) % 2 != 0:
 #     middle_index += 1
+# print(middle_index)
 #
 # part1 = nums[:middle_index]
 # part2 = nums[middle_index:]
